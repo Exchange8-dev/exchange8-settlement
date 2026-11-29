@@ -52,7 +52,7 @@ drives:
 | `fx_core.rs` | Currency-exposure ledger with value-date buckets and limits, spot settlement legs (T+0/T+1/T+2), FX-swap rolls, forward and NDF settlement |
 | `crypto_ext.rs` | Crypto precision semantics (×10⁸ scale pairs), continuous 24/7 market mode, `CustodyAdapter` trait + reference impl, atomic settlement-batch gate, withdrawal step-up/limits, fiat/crypto margin rails |
 | `options.rs` | Exercise/assignment/expiry engine (European/American, cash/physical, pro-rata/random assignment) |
-| `registration.rs` | Self-registration: Shield policy set, PG role, admin scopes, error codes, RFW admin pages, M2M DCR grants, SQL init migration |
+| `registration.rs` | Self-registration: Shield policy set, PG role, admin scopes, error codes, SDUI admin pages, M2M DCR grants, SQL init migration |
 
 ```mermaid
 graph TD
@@ -218,7 +218,7 @@ Pure cores; no pasted signatures - the concepts:
 ## 7. Unresolved Questions / Future Designs
 
 - The HTTP surface today carries health, `/openapi.json` and the Shield
-  policy-admin API; the RFW admin pages declared in registration
+  policy-admin API; the SDUI admin pages declared in registration
   (`novation`, `custody`, `collateral`, `blocks`) do not yet have mounted
   data/UI handlers in this binary.
 - Domain event emission (novation, custody movements, FX legs, exercise and

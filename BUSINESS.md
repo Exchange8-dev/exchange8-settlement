@@ -47,7 +47,7 @@
 | 9 | Fiat margin rails | Ledger-entry request shapes for margin-collateral movements via Bank8:Ledger |
 | 10 | FX conversion core | Currency-exposure ledger with value-date buckets and limits; spot legs; FX-swap rolls; forward and NDF settlement |
 | 11 | Options exercise / assignment / expiry | Early exercise (American), auto-exercise at expiry, pro-rata or random short assignment, cash or physical settlement |
-| 12 | Admin surfaces | Four RFW admin pages (novation, custody, collateral, blocks) registered with the platform admin shell |
+| 12 | Admin surfaces | Four SDUI admin pages (novation, custody, collateral, blocks) registered with the platform admin shell |
 | 13 | Audit & events | Every state change journaled and relayed to Sentin8:Bus (outbox producer) and the platform audit ingest |
 
 **What the service does NOT own (business boundary)**

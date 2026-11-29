@@ -538,10 +538,10 @@ Cron.
 | System (M2M) | Give-up allocation / block validation (`exchange8:giveup:write`, `exchange8:blocktrade:write`) | scope-mirror permit | outbox event (see §10) |
 | System (M2M) | FX legs + exposure verdicts (`exchange8:settlement:write`) | scope-mirror permit | outbox event (see §10) |
 | System (M2M) | Exercise / assignment / expiry (`exchange8:novation:write`) | scope-mirror permit | `exchange8:clearing:exercise:requested`, `exchange8:clearing:assignment:allocated`, `exchange8:clearing:expiry:settled` |
-| Admin (RFW) | `/v1/admin/ui/novation` + `POST /v1/admin/novation` (page `Novation`) | `exchange8:novation:read` / `:write` | - |
-| Admin (RFW) | `/v1/admin/ui/custody` + `POST /v1/admin/custody` (page `Custody`) | `exchange8:custody:read` / `:write` | - |
-| Admin (RFW) | `/v1/admin/ui/collateral` + `POST /v1/admin/collateral` | `exchange8:collateral:read` / `:write` | - |
-| Admin (RFW) | `/v1/admin/ui/blocks` + `POST /v1/admin/blocks` (page `Block Trades`) | `exchange8:blocktrade:read` / `:write` | - |
+| Admin (SDUI) | `/v1/admin/ui/novation` + `POST /v1/admin/novation` (page `Novation`) | `exchange8:novation:read` / `:write` | - |
+| Admin (SDUI) | `/v1/admin/ui/custody` + `POST /v1/admin/custody` (page `Custody`) | `exchange8:custody:read` / `:write` | - |
+| Admin (SDUI) | `/v1/admin/ui/collateral` + `POST /v1/admin/collateral` | `exchange8:collateral:read` / `:write` | - |
+| Admin (SDUI) | `/v1/admin/ui/blocks` + `POST /v1/admin/blocks` (page `Block Trades`) | `exchange8:blocktrade:read` / `:write` | - |
 | Admin | Shield policy-admin API (`exchange8:settlement:policy:read` / `:write`) | role `exchange8:settlement:admin` | `sentin8:sys:policy` family |
 | Ops | `GET /v1/health`, `/openapi.json` | unauthenticated (health), none | - |
 
@@ -832,7 +832,7 @@ graph TD
 
 ## 10. Open Questions
 
-- RFW admin pages (`novation`, `custody`, `collateral`, `blocks`) are
+- SDUI admin pages (`novation`, `custody`, `collateral`, `blocks`) are
   registered but their data/UI handlers are not mounted in this binary -
   wiring the `RFC 4.15` admin surface for these resources is outstanding.
 - `settlement.outbox` event emission from handlers (event types, stream
