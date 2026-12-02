@@ -1,6 +1,5 @@
 # Exchange8:Settlement
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](../../LICENSE)
-[![Built with Rust](https://img.shields.io/badge/Built%20with-Rust-orange.svg)](https://www.rust-lang.org/)
 [![Docs](https://img.shields.io/badge/docs/read-3aa757.svg)](https://exchange8.dev/docs/services/settlement)
 [![Website](https://img.shields.io/badge/website-exchange8.dev-1a73e8.svg)](https://exchange8.dev)
 ## 1. Summary
@@ -12,7 +11,7 @@ fiat rails, give-up/give-in allocation between executing and clearing brokers,
 block/EFP/EFR trade reporting validation, FX conversion core (exposure, spot
 rails, forwards/NDF), options exercise/assignment/expiry, and CCP
 end-of-day file exports (CDS, SIS, Fortis) plus the settlement-netting CSV.
-It is a Rust axum binary built on the platform `sentin8::shell` crate
+It is an HTTP binary built on the platform `sentin8::shell` crate
 (Sentin8 Shell): registration, DB pool, health, Shield policy-admin mount,
 graceful drain.
 
